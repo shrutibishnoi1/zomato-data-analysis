@@ -17,7 +17,6 @@ The analysis is divided into two phases:
 
 ## Dataset
 
-## Dataset
 
 The original Zomato dataset is not included in this repository because of GitHub's file size limitations.
 
